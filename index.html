@@ -1,0 +1,714 @@
+<!-- =========================================================
+     SCHOOL RESOURCE CENTER
+     TECHNIQUES FOR CREATING A GOOD PROMPT
+     KANNADA + ENGLISH
+     ISOLATED BLOGGER WIDGET
+========================================================= -->
+
+<div id="src-prompt-tech-notes">
+
+<style>
+/* =========================
+   ISOLATED MAIN CONTAINER
+========================= */
+#src-prompt-tech-notes,
+#src-prompt-tech-notes *{
+    box-sizing:border-box;
+}
+
+#src-prompt-tech-notes{
+    --blue:#2563eb;
+    --dark:#173b82;
+    --cyan:#06b6d4;
+    --green:#059669;
+    --orange:#f59e0b;
+    --red:#ef4444;
+    --purple:#7c3aed;
+    --text:#243b64;
+    --light:#f5f9ff;
+    --border:#dbe5f1;
+
+    width:100%;
+    max-width:950px;
+    margin:20px auto;
+    padding:0;
+    font-family:"Noto Sans Kannada","Nirmala UI",Arial,sans-serif;
+    color:var(--text);
+    line-height:1.8;
+    background:#fff;
+}
+
+/* =========================
+   HEADER
+========================= */
+#src-prompt-tech-notes .src-header{
+    position:relative;
+    overflow:hidden;
+    padding:35px 22px;
+    text-align:center;
+    border-radius:24px;
+    color:#fff;
+    background:
+    linear-gradient(135deg,#173b82,#2563eb,#06b6d4);
+    box-shadow:0 12px 35px rgba(37,99,235,.25);
+}
+
+#src-prompt-tech-notes .src-header:before,
+#src-prompt-tech-notes .src-header:after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,.10);
+}
+
+#src-prompt-tech-notes .src-header:before{
+    width:180px;
+    height:180px;
+    left:-70px;
+    top:-70px;
+}
+
+#src-prompt-tech-notes .src-header:after{
+    width:220px;
+    height:220px;
+    right:-100px;
+    bottom:-100px;
+}
+
+#src-prompt-tech-notes .src-header>*{
+    position:relative;
+    z-index:2;
+}
+
+#src-prompt-tech-notes .src-logo{
+    display:inline-block;
+    padding:6px 15px;
+    border:1px solid rgba(255,255,255,.4);
+    border-radius:30px;
+    background:rgba(255,255,255,.12);
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.5px;
+    margin-bottom:12px;
+}
+
+#src-prompt-tech-notes .src-header h1{
+    margin:0 0 8px;
+    font-size:29px;
+    line-height:1.35;
+    font-weight:800;
+}
+
+#src-prompt-tech-notes .src-header p{
+    margin:0;
+    font-size:16px;
+    opacity:.95;
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+#src-prompt-tech-notes .src-toolbar{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:center;
+    margin:18px 0;
+}
+
+#src-prompt-tech-notes .src-search{
+    flex:1 1 280px;
+    min-width:220px;
+    padding:13px 17px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    outline:none;
+    font-size:15px;
+    background:#f8fbff;
+    color:#173b82;
+}
+
+#src-prompt-tech-notes .src-search:focus{
+    border-color:var(--blue);
+    box-shadow:0 0 0 3px rgba(37,99,235,.10);
+}
+
+#src-prompt-tech-notes .src-btn{
+    border:0;
+    border-radius:13px;
+    padding:12px 18px;
+    cursor:pointer;
+    font-weight:700;
+    font-family:inherit;
+    color:#fff;
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    box-shadow:0 6px 16px rgba(37,99,235,.20);
+}
+
+#src-prompt-tech-notes .src-btn:hover{
+    transform:translateY(-1px);
+}
+
+/* =========================
+   INTRO CARD
+========================= */
+#src-prompt-tech-notes .src-intro{
+    padding:22px;
+    margin-bottom:18px;
+    border-radius:18px;
+    background:linear-gradient(135deg,#eff6ff,#f0fdfa);
+    border:1px solid #d9e8fb;
+}
+
+#src-prompt-tech-notes .src-intro h2{
+    margin:0 0 10px;
+    color:#173b82;
+    font-size:21px;
+}
+
+#src-prompt-tech-notes .src-intro p{
+    margin:7px 0;
+}
+
+/* =========================
+   CONTENT CARDS
+========================= */
+#src-prompt-tech-notes .src-section{
+    margin:18px 0;
+    padding:22px;
+    border:1px solid var(--border);
+    border-radius:20px;
+    background:#fff;
+    box-shadow:0 5px 18px rgba(25,55,100,.06);
+    page-break-inside:avoid;
+}
+
+#src-prompt-tech-notes .src-title{
+    display:flex;
+    gap:13px;
+    align-items:flex-start;
+    margin-bottom:15px;
+}
+
+#src-prompt-tech-notes .src-number{
+    flex:0 0 42px;
+    width:42px;
+    height:42px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    color:#fff;
+    font-weight:800;
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    box-shadow:0 5px 14px rgba(37,99,235,.25);
+}
+
+#src-prompt-tech-notes .src-title h2{
+    margin:0;
+    color:#173b82;
+    font-size:20px;
+    line-height:1.45;
+}
+
+#src-prompt-tech-notes .src-en{
+    display:block;
+    font-size:15px;
+    color:#2563eb;
+    font-weight:700;
+    margin-top:2px;
+}
+
+#src-prompt-tech-notes p{
+    margin:9px 0;
+}
+
+#src-prompt-tech-notes ul{
+    margin:8px 0;
+    padding-left:24px;
+}
+
+#src-prompt-tech-notes li{
+    margin:7px 0;
+}
+
+/* =========================
+   HIGHLIGHT BOX
+========================= */
+#src-prompt-tech-notes .src-highlight{
+    margin:15px 0;
+    padding:15px 17px;
+    border-left:5px solid var(--blue);
+    border-radius:12px;
+    background:#f3f8ff;
+}
+
+#src-prompt-tech-notes .src-tip{
+    border-left-color:var(--green);
+    background:#effcf6;
+}
+
+#src-prompt-tech-notes .src-warning{
+    border-left-color:var(--orange);
+    background:#fff9ed;
+}
+
+/* =========================
+   TWO COLUMN
+========================= */
+#src-prompt-tech-notes .src-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:15px;
+    margin-top:15px;
+}
+
+#src-prompt-tech-notes .src-mini{
+    padding:17px;
+    border-radius:15px;
+    background:#f7faff;
+    border:1px solid #e1eaf6;
+}
+
+#src-prompt-tech-notes .src-mini h3{
+    margin:0 0 8px;
+    color:#173b82;
+    font-size:17px;
+}
+
+/* =========================
+   PROMPT BOX
+========================= */
+#src-prompt-tech-notes .src-prompt{
+    margin:12px 0;
+    padding:17px;
+    border-radius:15px;
+    background:#111827;
+    color:#f8fafc;
+    font-family:"Noto Sans Kannada",Arial,sans-serif;
+    overflow-x:auto;
+}
+
+#src-prompt-tech-notes .src-prompt-title{
+    color:#67e8f9;
+    font-weight:800;
+    margin-bottom:7px;
+}
+
+/* =========================
+   STEP CARDS
+========================= */
+#src-prompt-tech-notes .src-steps{
+    display:grid;
+    gap:11px;
+    margin-top:14px;
+}
+
+#src-prompt-tech-notes .src-step{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    padding:14px;
+    border-radius:14px;
+    background:#f8fbff;
+    border:1px solid #e1eaf6;
+}
+
+#src-prompt-tech-notes .src-step-no{
+    flex:0 0 34px;
+    height:34px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:10px;
+    color:#fff;
+    background:linear-gradient(135deg,#7c3aed,#2563eb);
+    font-weight:800;
+}
+
+/* =========================
+   CHECKLIST
+========================= */
+#src-prompt-tech-notes .src-check{
+    list-style:none;
+    padding-left:0;
+}
+
+#src-prompt-tech-notes .src-check li{
+    padding:10px 12px;
+    margin:7px 0;
+    border-radius:10px;
+    background:#f6fbff;
+    border:1px solid #e0eaf5;
+}
+
+#src-prompt-tech-notes .src-check li:before{
+    content:"✓";
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:24px;
+    height:24px;
+    margin-right:8px;
+    border-radius:50%;
+    background:#059669;
+    color:#fff;
+    font-weight:bold;
+}
+
+/* =========================
+   FOOTER
+========================= */
+#src-prompt-tech-notes .src-footer{
+    margin-top:25px;
+    padding:22px;
+    text-align:center;
+    border-radius:20px;
+    background:linear-gradient(135deg,#172554,#173b82);
+    color:#fff;
+}
+
+#src-prompt-tech-notes .src-footer-title{
+    font-size:19px;
+    font-weight:800;
+}
+
+#src-prompt-tech-notes .src-footer a{
+    display:inline-block;
+    margin-top:8px;
+    color:#fff;
+    font-weight:800;
+    text-decoration:none;
+    border-bottom:1px dashed rgba(255,255,255,.8);
+}
+
+/* =========================
+   COPY MESSAGE
+========================= */
+#src-prompt-tech-notes .src-copy-msg{
+    position:fixed;
+    left:50%;
+    bottom:25px;
+    transform:translateX(-50%) translateY(80px);
+    z-index:999999;
+    background:#111827;
+    color:#fff;
+    padding:11px 18px;
+    border-radius:30px;
+    font-size:14px;
+    opacity:0;
+    transition:.3s;
+    pointer-events:none;
+}
+
+#src-prompt-tech-notes .src-copy-msg.show{
+    transform:translateX(-50%) translateY(0);
+    opacity:1;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media(max-width:650px){
+    #src-prompt-tech-notes{ padding:8px; }
+    #src-prompt-tech-notes .src-header{ padding:27px 15px; border-radius:18px; }
+    #src-prompt-tech-notes .src-header h1{ font-size:22px; }
+    #src-prompt-tech-notes .src-header p{ font-size:14px; }
+    #src-prompt-tech-notes .src-section{ padding:16px; border-radius:16px; }
+    #src-prompt-tech-notes .src-title h2{ font-size:17px; }
+    #src-prompt-tech-notes .src-en{ font-size:14px; }
+    #src-prompt-tech-notes .src-grid{ grid-template-columns:1fr; }
+    #src-prompt-tech-notes .src-number{ flex-basis:38px; width:38px; height:38px; }
+}
+
+/* =========================
+   PRINT
+========================= */
+@media print{
+    body{ margin:0!important; padding:0!important; background:#fff!important; }
+    #src-prompt-tech-notes{ max-width:none!important; width:100%!important; margin:0!important; padding:15mm 12mm 18mm!important; box-shadow:none!important; }
+    #src-prompt-tech-notes .src-toolbar{ display:none!important; }
+    #src-prompt-tech-notes .src-header{ box-shadow:none!important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    #src-prompt-tech-notes .src-section{ box-shadow:none!important; }
+    #src-prompt-tech-notes .src-print-header{ display:block!important; position:fixed; top:0; left:0; right:0; height:12mm; text-align:center; font-size:10pt; font-weight:bold; color:#173b82; background:#fff; border-bottom:1px solid #ccd7e6; padding:3mm; }
+    #src-prompt-tech-notes .src-print-footer{ display:block!important; position:fixed; bottom:0; left:0; right:0; height:12mm; text-align:center; font-size:8.5pt; color:#173b82; background:#fff; border-top:1px solid #ccd7e6; padding:3mm; }
+    #src-prompt-tech-notes .src-print-footer a{ color:#173b82!important; text-decoration:none!important; }
+    #src-prompt-tech-notes .src-footer{ display:none!important; }
+    #src-prompt-tech-notes .src-section{ break-inside:avoid; page-break-inside:avoid; }
+}
+
+#src-prompt-tech-notes .src-print-header,
+#src-prompt-tech-notes .src-print-footer{
+    display:none;
+}
+</style>
+
+<!-- PRINT HEADER -->
+<div class="src-print-header">
+    SCHOOL RESOURCE CENTER
+</div>
+
+<!-- ================= HEADER ================= -->
+<div class="src-header">
+    <div class="src-logo">
+        🎓 SCHOOL RESOURCE CENTER
+    </div>
+    <h1>
+        ಉತ್ತಮ Prompt ರಚಿಸುವ ಪ್ರಮುಖ ತಂತ್ರಗಳು
+        <br>
+        Advanced Techniques for Creating Effective Prompts
+    </h1>
+    <p>
+        ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಶಿಕ್ಷಕರಿಗಾಗಿ ಸಮಗ್ರ ದ್ವಿಭಾಷಾ ನೋಟ್ಸ್
+        <br>
+        Complete Bilingual Notes for Students & Teachers
+    </p>
+</div>
+
+<!-- ================= TOOLBAR ================= -->
+<div class="src-toolbar">
+    <input type="search" id="srcAIsearch" class="src-search" placeholder="🔎 ವಿಷಯವನ್ನು ಹುಡುಕಿ / Search topic...">
+    <button class="src-btn" onclick="srcAIPrint()">🖨️ Print / ಮುದ್ರಿಸಿ</button>
+</div>
+
+<!-- ================= INTRO ================= -->
+<div class="src-intro">
+    <h2>🤖 ಪರಿಚಯ / Introduction</h2>
+    <p>
+        AI ಯಿಂದ ಅತ್ಯಂತ ನಿಖರವಾದ ಮತ್ತು ಗುಣಮಟ್ಟದ ಉತ್ತರಗಳನ್ನು ಪಡೆದುಕೊಳ್ಳಲು ಕೆಲವು ವಿಶೇಷ ತಂತ್ರಗಳನ್ನು (Techniques) ಬಳಸಿ ಪ್ರಾಂಪ್ಟ್ ಬರೆಯುವುದು ಅಗತ್ಯ. ಇದನ್ನು <strong>Advanced Prompt Engineering</strong> ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.
+    </p>
+    <p>
+        To get the best possible results from AI, we need to apply specific prompt engineering techniques that guide the AI to think and respond more accurately.
+    </p>
+    <div class="src-highlight src-tip">
+        💡 <strong>ಮುಖ್ಯ ಉದ್ದೇಶ / Main Goal:</strong>
+        AI ಗೆ ಕೇವಲ ಪ್ರಶ್ನೆ ಕೇಳುವುದಲ್ಲ, ಬದಲಿಗೆ ಅದು ಹೇಗೆ ಯೋಚಿಸಬೇಕು ಮತ್ತು ಯಾವ ರೂಪದಲ್ಲಿ ಉತ್ತರ ನೀಡಬೇಕು ಎಂದು ನಿರ್ದೇಶಿಸುವುದು.
+    </div>
+</div>
+
+<!-- ================= SECTION 01 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">01</div>
+        <h2>
+            1. ಪಾತ್ರ ವಹಿಸುವ ತಂತ್ರ (Persona / Role-Playing)
+            <span class="src-en">Persona Technique</span>
+        </h2>
+    </div>
+    <p>
+        AI ಗೆ ಒಂದು ನಿರ್ದಿಷ್ಟ ಪಾತ್ರವನ್ನು ನೀಡಿದಾಗ, ಅದು ಆ ಕ್ಷೇತ್ರದ ತಜ್ಞರಂತೆ ಯೋಚಿಸಿ ಅತ್ಯಂತ ವೃತ್ತಿಪರವಾದ ಉತ್ತರಗಳನ್ನು ನೀಡುತ್ತದೆ.
+    </p>
+    <div class="src-prompt">
+        "ನೀನು ಹಿರಿಯ ವಿಜ್ಞಾನ ಶಿಕ್ಷಕನಾಗಿ ವರ್ತಿಸು. 8ನೇ ತರಗತಿ ವಿದ್ಯಾರ್ಥಿಗೆ 'ಸೌರವ್ಯೂಹ'ದ ಬಗ್ಗೆ ಕುತೂಹಲ ಮೂಡುವಂತೆ ವಿವರಿಸು."
+    </div>
+</div>
+
+<!-- ================= SECTION 02 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">02</div>
+        <h2>
+            2. ಹಂತ-ಹಂತವಾಗಿ ಯೋಚಿಸುವ ತಂತ್ರ (Chain-of-Thought)
+            <span class="src-en">Chain-of-Thought Technique</span>
+        </h2>
+    </div>
+    <p>
+        ಸಂಕೀರ್ಣವಾದ ಗಣಿತ ಅಥವಾ ತಾರ್ಕಿಕ ಸಮಸ್ಯೆಗಳನ್ನು ಬಿಡಿಸುವಾಗ, ಉತ್ತರವನ್ನು ನೇರವಾಗಿ ನೀಡುವ ಬದಲು ಹಂತ ಹಂತವಾಗಿ (Step-by-step) ವಿವರಿಸಲು AI ಗೆ ಸೂಚಿಸಬೇಕು.
+    </p>
+    <div class="src-prompt">
+        "ಈ ಗಣಿತದ ಲೆಕ್ಕವನ್ನು ನೇರವಾಗಿ ಉತ್ತರಿಸಬೇಡ. ಪ್ರತಿ ಹಂತದಲ್ಲೂ (Step by Step) ಸೂತ್ರವನ್ನು ವಿವರಿಸುತ್ತಾ ಕನ್ನಡದಲ್ಲಿ ಬಿಡಿಸಿ ತೋರಿಸು."
+    </div>
+</div>
+
+<!-- ================= SECTION 03 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">03</div>
+        <h2>
+            3. ಉದಾಹರಣೆ ನೀಡುವ ತಂತ್ರ (Few-Shot Prompting)
+            <span class="src-en">Few-Shot Prompting Technique</span>
+        </h2>
+    </div>
+    <p>
+        ನಿಮಗೆ ಯಾವ ರೀತಿಯ ಉತ್ತರ ಬೇಕು ಎಂಬುದಕ್ಕೆ ಒಂದೆರಡು ಉದಾಹರಣೆಗಳನ್ನು ನೀಡುವುದರ ಮೂಲಕ AI ಗೆ ಮಾರ್ಗದರ್ಶನ ಮಾಡಬಹುದು.
+    </p>
+    <div class="src-prompt">
+        "ಕೆಳಗಿನ ಉದಾಹರಣೆಯಂತೆ ಪ್ರಾಣಿಗಳ ಹೆಸರು ಮತ್ತು ಅವುಗಳ ವಾಸಸ್ಥಳವನ್ನು ಪಟ್ಟಿ ಮಾಡು: (ಉದಾ: ಸಿಂಹ - ಕಾಡು). ಈಗ 'ತಿಮಿಂಗಿಲ', 'ನಾಯಿ' ಮತ್ತು 'ಗಿಳಿ' ಇವುಗಳಿಗೆ ಬರೆ."
+    </div>
+</div>
+
+<!-- ================= SECTION 04 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">04</div>
+        <h2>
+            4. ಋಣಾತ್ಮಕ ನಿರ್ಬಂಧಗಳು (Negative Constraints)
+            <span class="src-en">Negative Prompting</span>
+        </h2>
+    </div>
+    <p>
+        AI ಯಾವ ರೀತಿಯ ಉತ್ತರಗಳನ್ನು ನೀಡಬಾರದು ಅಥವಾ ಯಾವ ತಪ್ಪುಗಳನ್ನು ಮಾಡಬಾರದು ಎಂಬುದನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಮುಂಚಿತವಾಗಿ ತಿಳಿಸುವುದು.
+    </p>
+    <div class="src-prompt">
+        "ಕರ್ನಾಟಕದ ಇತಿಹಾಸದ ಬಗ್ಗೆ 200 ಪದಗಳಲ್ಲಿ ಬರೆ. ಆದರೆ ಯಾವುದೇ ತಾಂತ್ರಿಕ ಅಥವಾ ಕಠಿಣ ಇಂಗ್ಲಿಷ್ ಪದಗಳನ್ನು ಬಳಸಬೇಡ; ಕೇವಲ ಸರಳ ಕನ್ನಡ ಪದಗಳಿರಲಿ."
+    </div>
+</div>
+
+<!-- ================= SECTION 05 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">05</div>
+        <h2>
+            ನೆನಪಿಡಬೇಕಾದ ಪ್ರಮುಖ ಅಂಶಗಳು (Checklist)
+            <span class="src-en">Key Takeaways</span>
+        </h2>
+    </div>
+    <ul class="src-check">
+        <li>AI ಗೆ ಸೂಕ್ತವಾದ ಪಾತ್ರವನ್ನು (Role) ನೀಡುವುದರಿಂದ ಉತ್ತರದ ಗುಣಮಟ್ಟ ಸುಧಾರಿಸುತ್ತದೆ.</li>
+        <li>ಕಠಿಣ ವಿಷಯಗಳಿಗೆ 'ಹಂತ ಹಂತವಾಗಿ ವಿವರಿಸಿ' ಎಂಬ ತಂತ್ರವನ್ನು ಬಳಸಿ.</li>
+        <li>ನಿಮಗೆ ಬೇಡವಾದ ವಿಷಯಗಳನ್ನು ಮುಂಚಿತವಾಗಿ ನಿರ್ಬಂಧಿಸಿ (Negative Constraints).</li>
+        <li>ಉತ್ತರವು ನಿರೀಕ್ಷಿತ ಮಟ್ಟದಲ್ಲಿ ಬರದಿದ್ದರೆ ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಮತ್ತಷ್ಟು ಸ್ಪಷ್ಟಪಡಿಸಿ.</li>
+    </ul>
+</div>
+
+<!-- ================= CONCLUSION ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">✓</div>
+        <h2>
+            ಸಮಾರೋಪ
+            <span class="src-en">Conclusion</span>
+        </h2>
+    </div>
+    <p>
+        ಈ ಸುಧಾರಿತ ಪ್ರಾಂಪ್ಟ್ ತಂತ್ರಗಳನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳುವುದರಿಂದ AI ಯಂತ್ರಗಳ ಜೊತೆಗಿನ ನಮ್ಮ ಸಂವಹನವು ಅತ್ಯಂತ ಪರಿಣಾಮಕಾರಿಯಾಗುತ್ತದೆ ಮತ್ತು ಕಲಿಕೆಯ ಪ್ರಕ್ರಿಯೆಯು ಸುಲಭವಾಗುತ್ತದೆ.
+    </p>
+    <div class="src-highlight src-tip">
+        🌟 <strong>ಸಂದೇಶ / Message:</strong>
+        <br>
+        <strong>ಸರಿಯಾದ ತಂತ್ರದೊಂದಿಗೆ ಬರೆದ ಪ್ರಾಂಪ್ಟ್, AI ನಿಂದ ಅದ್ಭುತಗಳನ್ನು ಹೊರತರಬಲ್ಲದು!</strong>
+        <br>
+        Advanced prompting techniques unlock the true potential of AI!
+    </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<div class="src-footer">
+    <div class="src-footer-title">
+        🎓 SCHOOL RESOURCE CENTER
+    </div>
+    <div>
+        Karnataka Educational Resources
+    </div>
+    <a href="https://bilingualmediumschools.blogspot.com/" target="_blank" rel="noopener noreferrer">
+        🌐 https://bilingualmediumschools.blogspot.com/
+    </a>
+    <div style="margin-top:10px;font-size:12px;opacity:.8;">
+        Educational Notes • Kannada + English • Advanced Prompt Techniques
+    </div>
+</div>
+
+<!-- PRINT FOOTER -->
+<div class="src-print-footer">
+    <strong>SCHOOL RESOURCE CENTER</strong>
+    &nbsp; | &nbsp;
+    <a href="https://bilingualmediumschools.blogspot.com/" target="_blank">
+       bilingualmediumschools.blogspot.com
+    </a>
+</div>
+
+<div class="src-copy-msg" id="srcCopyMessage">
+    📋 ವಿಷಯವನ್ನು ಕಾಪಿ ಮಾಡಲಾಗಿದೆ — 00
+</div>
+
+<script>
+(function(){
+    /* SEARCH */
+    var searchBox = document.getElementById("srcAIsearch");
+    if(searchBox){
+        searchBox.addEventListener("input",function(){
+            var query = this.value.toLowerCase().trim();
+            var sections = document.querySelectorAll("#src-prompt-tech-notes .src-section");
+            sections.forEach(function(section){
+                var text = section.innerText.toLowerCase();
+                if(text.indexOf(query) !== -1){
+                    section.style.display = "";
+                }else{
+                    section.style.display = "none";
+                }
+            });
+        });
+    }
+
+    /* PRINT */
+    window.srcAIPrint = function(){
+        window.print();
+    };
+
+    /* COPY PROTECTION */
+    document.addEventListener("copy",function(e){
+        var selection = window.getSelection();
+        if(!selection || !selection.toString()){ return; }
+        var copiedText = selection.toString();
+        var finalText = copiedText + "\n\n00\nSCHOOL RESOURCE CENTER\nhttps://bilingualmediumschools.blogspot.com/";
+        if(e.clipboardData){
+            e.clipboardData.setData("text/plain", finalText);
+            e.preventDefault();
+        }
+        var msg = document.getElementById("srcCopyMessage");
+        if(msg){
+            msg.classList.add("show");
+            setTimeout(function(){
+                msg.classList.remove("show");
+            },2200);
+        }
+    });
+})();
+</script>
+
+</div>
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ಇದು ಮೊಬೈಲ್‌ನಲ್ಲಿಯೂ ಡೆಸ್ಕ್‌ಟಾಪ್ ವ್ಯೂ ಬರುವುದನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ -->
+    <meta name="viewport" content="width=1200, initial-scale=1.0">
+    <title>ನಿಮ್ಮ ಪೇಜ್ ಶೀರ್ಷಿಕೆ</title>
+</head>
+
+
+
+
+
+
+
+
+
+
+
+<style>
+@media print{
+  .no-print{
+    display:none !important;
+  }
+}
+</style>
+
+<div class="no-print" style="text-align:center;margin:15px 0;">
+  <a href="https://bilingualmediumschools.blogspot.com/2026/04/home-page.html"
+     target="_blank"
+     style="display:inline-block;
+            background:#1565c0;
+            color:#fff;
+            text-decoration:none;
+            padding:10px 18px;
+            border-radius:8px;
+            font-weight:bold;
+            font-size:16px;">
+<br> ರಚನೆ: ಮನೋಹರ್ ಆರ್‌ ಕೆ.ಜಿ.ಎಫ್<br>
+    🌐 School Resource Centre – Click Here to Visit
+  </a>
+</div>
+
